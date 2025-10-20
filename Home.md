@@ -1,5 +1,3 @@
-Welcome to the honeycomb wiki!
-
 ## ONC Health IT Certification Criteria (45 CFR § 170.315)
 
 | Criterion | Module Name | Requirements |

@@ -2,8 +2,8 @@ Welcome to the honeycomb wiki!
 
 ## ONC Health IT Certification Criteria (45 CFR § 170.315)
 
-| Criterion | Module Name | Requirements |
-|-----------|-------------|--------------|
+| Criterion   | Module Name | Requirements |
+|-------------|-------------|--------------|
 | **[§170.315(a)(1)](170.315.a.1)** | [order-catalog](packages/order-catalog) | *Computerized provider order entry—medications*<br/>Enable a user to record, change, and access medication orders. Optional "reason for order" field. |
 | **[§170.315(a)(2)](170.315.a.2)** | [order-catalog](packages/order-catalog) | *Computerized provider order entry—laboratory*<br/>Enable a user to record, change, and access laboratory orders. Optional "reason for order" field. |
 | **[§170.315(a)(3)](170.315.a.3)** | [clinical-lists](packages/clinical-lists) | *Computerized provider order entry—diagnostic imaging*<br/>Enable a user to record, change, and access diagnostic imaging orders. Optional "reason for order" field. |

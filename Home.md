@@ -1,4 +1,25 @@
+Welcome to the honeycomb wiki!
+
 ## ONC Health IT Certification Criteria (45 CFR § 170.315)
+
+<style>
+table {
+  table-layout: fixed;
+}
+table th:nth-child(1),
+table td:nth-child(1) {
+  width: 180px;
+  white-space: nowrap;
+}
+table th:nth-child(2),
+table td:nth-child(2) {
+  width: 200px;
+}
+table th:nth-child(3),
+table td:nth-child(3) {
+  width: auto;
+}
+</style>
 
 | Criterion | Module Name | Requirements |
 |-----------|-------------|--------------|
